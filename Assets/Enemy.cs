@@ -1,7 +1,4 @@
-using System.Diagnostics.Tracing;
-using NUnit.Framework.Constraints;
 using Pathfinding;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
